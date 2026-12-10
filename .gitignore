@@ -1,0 +1,17 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs temporales y documentos PDF locales (evita subir artículos con derechos de autor)
+*.log
+*.pdf
